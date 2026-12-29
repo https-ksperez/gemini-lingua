@@ -1,0 +1,25 @@
+{
+  "name": "app-tutor-english-google",
+  "version": "1.0.0",
+  "description": "English Voice Tutor Live (GDG Edition) - Build-Time RAG & AI Live Engine",
+  "main": "scripts/generate_graph.mjs",
+  "type": "module",
+  "scripts": {
+    "generate:graph": "node scripts/generate_graph.mjs",
+    "test:rag": "node scripts/test_rag_session.mjs",
+    "test": "cd app_tutor_english && flutter test"
+  },
+  "keywords": [
+    "gdg",
+    "gemini",
+    "voice-tutor",
+    "english",
+    "flutter"
+  ],
+  "author": "GDG Community",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@google/genai": "2.20.0",
+    "dotenv": "17.4.2"
+  }
+}

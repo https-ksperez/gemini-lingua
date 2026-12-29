@@ -1,0 +1,6 @@
+minimumReleaseAge: 1440
+overrides:
+  ws: 8.23.0
+allowBuilds:
+  '@google/genai': true
+  protobufjs: true

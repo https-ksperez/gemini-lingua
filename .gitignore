@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.jks
+*.keystore
+key.properties
+*.apk
+*.aab
+private-symbols/
+.tooling/
+# Documentos de referencia: pueden tener derechos de autor
+assets/books/*
+!assets/books/README.md

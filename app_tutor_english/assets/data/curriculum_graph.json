@@ -1,0 +1,1276 @@
+{
+  "curriculum_title": "Unified English Mastery Framework",
+  "version": "1.1.0",
+  "nodes": [
+    {
+      "id": "step_01_personal_object_pronouns",
+      "title": "Personal & Object Pronouns",
+      "cefr_level": "A1",
+      "prerequisites": [],
+      "grammar_rules": [
+        "Subject pronouns (I, you, he, she, it, we, they) replace subject nouns before main verbs.",
+        "Object pronouns (me, you, him, her, it, us, them) substitute nouns receiving the direct or indirect action of the verb or preposition.",
+        "Subject and object forms must align in person and number across clause transformations."
+      ],
+      "target_vocabulary": [
+        "anesthesiologist",
+        "clever",
+        "colleagues",
+        "flat",
+        "hard-working",
+        "roommate",
+        "teenager",
+        "trust"
+      ],
+      "practice_prompts": [
+        "Introduce your family members, alternating between subject pronouns for their roles and object pronouns for how you help them.",
+        "Roleplay meeting a new roommate and explaining who lives in your flat using 'he', 'she', 'they', 'him', and 'her'."
+      ],
+      "pedagogical_theory": [
+        "Personal pronouns eliminate noun repetition. Subject pronouns precede finite verbs, while objective pronouns follow transitive verbs and prepositions.",
+        "In communicative language teaching (CLT), contrastive drill charts provide pattern recognition before communicative deployment in biographical profiles."
+      ],
+      "common_pitfalls": [
+        "Confusing subject and object pronouns in compound structures (e.g., saying 'Between you and I' instead of 'Between you and me').",
+        "Misusing 'it' for people or using 'he/she' for inanimate objects or general singular concepts."
+      ],
+      "book_drills": [
+        "Name Swap: say it again without the names. 'Lucía repairs bicycles' -> 'She repairs bicycles'; 'Mateo and I share an office' -> 'We share an office'; 'Your keys are under the sofa' -> 'They are under the sofa'.",
+        "Who Receives It: finish with an object pronoun. 'My cousins live far away, so I call ___ on Sundays' -> 'them'; 'We are lost. Can you help ___?' -> 'us'; 'That is Diego's helmet. Please give it to ___' -> 'him'."
+      ],
+      "rubric_criteria": [
+        "Accurate grammatical case selection between subject and object pronouns.",
+        "Pronunciation clarity and phonetic differentiation between vowel sounds in 'he' vs 'him' and 'it' vs 'eat'."
+      ]
+    },
+    {
+      "id": "step_02_nouns_there_is_there_are",
+      "title": "Countable/Uncountable Nouns and Existential 'There is/are'",
+      "cefr_level": "A1",
+      "prerequisites": [
+        "step_01_personal_object_pronouns"
+      ],
+      "grammar_rules": [
+        "Use 'there is' (or contraction 'there's') with singular countable nouns and all uncountable nouns.",
+        "Use 'there are' exclusively with plural countable nouns.",
+        "Plural nouns follow regular inflectional rules (-s, -es, -ies, -ves) with specific irregular stems (person/people, foot/feet, child/children)."
+      ],
+      "target_vocabulary": [
+        "boarding pass",
+        "customs",
+        "flight",
+        "passport",
+        "partitive",
+        "taxes",
+        "tray",
+        "uncountable"
+      ],
+      "practice_prompts": [
+        "Describe all the items inside your travel bag at airport customs using countable and uncountable nouns with correct partitives.",
+        "Guide a visitor through a grocery store inventory explaining what there is and what there are on the shelves."
+      ],
+      "pedagogical_theory": [
+        "Countable nouns possess discrete boundaries and plural forms, while mass/uncountable nouns require partitives (e.g., 'a slice of', 'a can of') to specify quantities.",
+        "Existential clauses establish topic grounds without introducing agentive subjects, fundamental for situational description."
+      ],
+      "common_pitfalls": [
+        "Pluralizing mass nouns directly (e.g., saying 'rices' or 'breads' instead of 'grains of rice' or 'loaves of bread').",
+        "Using 'there are' with uncountable nouns (e.g., 'there are milk on the counter')."
+      ],
+      "book_drills": [
+        "Kitchen Check: choose the right form. '___ two lemons in the bowl' -> 'There are'; '___ some coffee in the pot' -> 'There is'; '___ a spider near the window!' -> 'There is'.",
+        "One to Many: make the whole sentence plural. 'There is a child in the pool' -> 'There are children in the pool'; 'This shelf is full' -> 'These shelves are full'; 'My foot is cold' -> 'My feet are cold'."
+      ],
+      "rubric_criteria": [
+        "Proper syntactic agreement between 'there is/are' and subsequent noun phrases.",
+        "Correct categorization and quantification of mass versus count items."
+      ]
+    },
+    {
+      "id": "step_03_present_simple_imperatives",
+      "title": "Present Simple Tense & Imperatives",
+      "cefr_level": "A1",
+      "prerequisites": [
+        "step_01_personal_object_pronouns",
+        "step_02_nouns_there_is_there_are"
+      ],
+      "grammar_rules": [
+        "In affirmative third-person singular (he, she, it), append -s or -es to the lexical verb root.",
+        "Use auxiliary 'do/does' for negative statements ('do not'/'does not') and interrogatives, returning the lexical verb to bare infinitive.",
+        "Form imperatives using the base form of the verb without subject pronouns, negated with 'don't'."
+      ],
+      "target_vocabulary": [
+        "amazed",
+        "delighted",
+        "figure out",
+        "gentleman",
+        "grocery store",
+        "imperative",
+        "stare",
+        "routine"
+      ],
+      "practice_prompts": [
+        "Describe your daily work and weekend routines to a coworker using frequency adverbs.",
+        "Give clear procedural instructions and warnings to a newcomer operating appliances in an office kitchen."
+      ],
+      "pedagogical_theory": [
+        "The simple present encodes habitual actions, timeless general truths, and permanent states.",
+        "Imperatives directly realize pragmatic speech acts such as commands, advice, warnings, and instructional sequencing without surface subjects."
+      ],
+      "common_pitfalls": [
+        "Omitting third-person '-s' in affirmative statements (e.g., 'He live in London').",
+        "Double-marking the third-person inflection in negatives or questions (e.g., 'Does he works here?')."
+      ],
+      "book_drills": [
+        "Say No, Then Ask: 'Elena teaches chemistry' -> 'Elena doesn't teach chemistry' -> 'Does Elena teach chemistry?'; 'The buses run at night' -> 'The buses don't run at night' -> 'Do the buses run at night?'.",
+        "Quick Instructions: turn the need into a command. 'The door must stay closed' -> 'Keep the door closed'; 'It is a bad idea to touch that wire' -> 'Don't touch that wire'; 'You need to save the file' -> 'Save the file'."
+      ],
+      "rubric_criteria": [
+        "Systematic production of 3rd person singular verb inflections.",
+        "Accurate auxiliary inversion in yes/no questions and negative contractions."
+      ]
+    },
+    {
+      "id": "step_04_present_continuous",
+      "title": "Present Continuous Tense",
+      "cefr_level": "A1",
+      "prerequisites": [
+        "step_03_present_simple_imperatives"
+      ],
+      "grammar_rules": [
+        "Construct present continuous clauses using subject + present auxiliary 'to be' (am/is/are) + base verb-ing.",
+        "Spelling modifications: drop silent '-e' before '-ing' (make -> making), double final consonant in stressed CVC syllables (run -> running).",
+        "Formulate negatives by appending 'not' directly to the auxiliary 'be' (e.g., 'He is not working')."
+      ],
+      "target_vocabulary": [
+        "assistant",
+        "baking",
+        "date",
+        "lounge",
+        "patient",
+        "pretending",
+        "surfing the net",
+        "surgery"
+      ],
+      "practice_prompts": [
+        "Look around your room or imagine a busy hospital lounge, describing exactly what each person is doing right now.",
+        "Roleplay a phone conversation where you explain why you cannot talk right now due to simultaneous ongoing tasks."
+      ],
+      "pedagogical_theory": [
+        "The present continuous encodes aspectual imperfectivity: actions in progress at the speech moment or temporary ongoing scenarios.",
+        "Contrastive focus with Simple Present highlights the distinction between permanent state/habit and transient present action."
+      ],
+      "common_pitfalls": [
+        "Omitting the auxiliary verb 'be' (e.g., 'She cooking dinner' instead of 'She is cooking dinner').",
+        "Using stative verbs in continuous aspect (e.g., 'I am knowing the answer')."
+      ],
+      "book_drills": [
+        "Live Commentary: describe the action now. 'The baby / sleep' -> 'The baby is sleeping'; 'Two dogs / run on the beach' -> 'Two dogs are running on the beach'; 'I / write an email' -> 'I am writing an email'.",
+        "Correct the Reporter: deny it and give the real action. 'Is Sofía cooking? (paint)' -> 'No, she isn't cooking. She is painting'; 'Are they arguing? (rehearse a play)' -> 'No, they aren't arguing. They are rehearsing a play'."
+      ],
+      "rubric_criteria": [
+        "Consistency in pairing auxiliary 'be' with present participle forms.",
+        "Appropriate choice between progressive aspect and simple aspect in spontaneous speech."
+      ]
+    },
+    {
+      "id": "step_06_articles_demonstratives",
+      "title": "Articles (A/An/The) & Demonstratives",
+      "cefr_level": "A1",
+      "prerequisites": [
+        "step_02_nouns_there_is_there_are"
+      ],
+      "grammar_rules": [
+        "Use indefinite article 'a' before singular countable nouns beginning with consonant sounds, and 'an' before vowel sounds.",
+        "Use definite article 'the' when referring to specific referents known to both speaker and listener, or already mentioned in context.",
+        "Use 'this/these' for proximal spatial/temporal referents, and 'that/those' for distal referents."
+      ],
+      "target_vocabulary": [
+        "backyard",
+        "busiest",
+        "gorgeous",
+        "lawn",
+        "meals",
+        "sleep over",
+        "spotless",
+        "upstairs"
+      ],
+      "practice_prompts": [
+        "Describe your ideal home, pointing out items in the front yard and back rooms using 'this', 'that', 'these', and 'those'.",
+        "Explain the furniture layout of an office, making clear distinctions between generic items ('a desk') and specific items ('the boss's desk')."
+      ],
+      "pedagogical_theory": [
+        "Definite and indefinite articles establish discourse reference and information packaging (given vs. new information).",
+        "Demonstratives establish deictic positioning, anchoring communication in shared physical or cognitive space."
+      ],
+      "common_pitfalls": [
+        "Selecting 'a' vs 'an' based on written letters rather than phonetic sounds (e.g., saying 'a hour' or 'an university').",
+        "Confusing plural distal 'those' with singular distal 'that' or plural proximal 'these'."
+      ],
+      "book_drills": [
+        "Listen to the First Sound: 'a' or 'an'? '___ honest answer' -> 'an'; '___ uniform' -> 'a'; '___ onion' -> 'an'; '___ European city' -> 'a'.",
+        "Near or Far: point and speak. (one mug in your hand) -> 'This mug is mine'; (boats on the horizon) -> 'Those boats are tiny'; (boots at your feet) -> 'These boots are wet'; (a tower across the valley) -> 'That tower is old'."
+      ],
+      "rubric_criteria": [
+        "Correct phonetic application of indefinite articles before vowel/consonant sounds.",
+        "Accurate spatial and numerical deictic control using demonstratives."
+      ]
+    },
+    {
+      "id": "step_07_prepositions_time_place",
+      "title": "Prepositions of Time and Place (At, In, On)",
+      "cefr_level": "A2",
+      "prerequisites": [
+        "step_03_present_simple_imperatives",
+        "step_06_articles_demonstratives"
+      ],
+      "grammar_rules": [
+        "Use 'at' for precise clock times, mealtimes, holiday periods, and fixed expressions (at 4pm, at night, at the weekend).",
+        "Use 'in' for enclosed spaces, months, seasons, years, decades, centuries, and non-specific parts of the day (in July, in 2024, in the morning).",
+        "Use 'on' for calendar dates, specific days of the week, and surfaces (on Monday, on June 5th, on the table)."
+      ],
+      "target_vocabulary": [
+        "aisle",
+        "bathtub",
+        "bell-boy",
+        "briefcase",
+        "cemetery",
+        "check-in",
+        "interested in",
+        "rely on"
+      ],
+      "practice_prompts": [
+        "Plan an itinerary with a friend, specifying exact arrival hours, meeting dates, and venue locations using 'at', 'in', and 'on'.",
+        "Check into a hotel, inquiring about check-in schedules, breakfast hours, and room locations."
+      ],
+      "pedagogical_theory": [
+        "Prepositions of time and place follow an abstract hierarchy from general/broad dimensions ('in') to intermediate/surface units ('on') to precise points ('at').",
+        "Prepositional fixed collocations ('good at', 'interested in', 'rely on') bridge syntax with lexical chunking."
+      ],
+      "common_pitfalls": [
+        "Saying 'in Monday' or 'at Monday' instead of 'on Monday'.",
+        "Saying 'in night' instead of 'at night' (in contrast with 'in the evening/afternoon')."
+      ],
+      "book_drills": [
+        "Calendar Challenge: 'The workshop starts ___ 9:15' -> 'at'; 'We planted the tree ___ 2019' -> 'in'; 'The museum is closed ___ Tuesdays' -> 'on'; 'It gets windy ___ August' -> 'in'.",
+        "Where Is the Cat: give three locations. 'She is ___ the roof' -> 'on'; 'She is ___ the laundry basket' -> 'in'; 'She is waiting ___ the front door' -> 'at'."
+      ],
+      "rubric_criteria": [
+        "Accurate selection of 'at', 'in', and 'on' across temporal expressions.",
+        "Correct production of dependent prepositions in fixed conversational adjective phrases."
+      ]
+    },
+    {
+      "id": "step_08_past_simple_regular_irregular",
+      "title": "Past Simple Tense: Regular & Irregular Verbs",
+      "cefr_level": "A2",
+      "prerequisites": [
+        "step_03_present_simple_imperatives"
+      ],
+      "grammar_rules": [
+        "Form affirmative regular past tense by affixing -ed or -d, with irregular verbs adopting specific ablaut stems (go/went, buy/bought).",
+        "Use auxiliary 'did not' (didn't) for all persons in negative statements, reverting the main verb to base form.",
+        "Formulate interrogatives with auxiliary 'Did' + subject + base verb."
+      ],
+      "target_vocabulary": [
+        "admit",
+        "crowded",
+        "facilities",
+        "filthy",
+        "national park",
+        "realize",
+        "swear",
+        "traffic jam"
+      ],
+      "practice_prompts": [
+        "Narrate a vacation trip or a disastrous day at an amusement park that did not go according to plan.",
+        "Interview a partner about their childhood memories, asking where they lived and what sports they played."
+      ],
+      "pedagogical_theory": [
+        "Past Simple denotes completed, punctual, or bounded past actions anchored at a specific temporal reference point.",
+        "Phonological realization of regular endings requires categorical mastery of /t/, /d/, and /ɪd/ allomorphs."
+      ],
+      "common_pitfalls": [
+        "Double past marking with auxiliaries (e.g., 'I didn't went' instead of 'I didn't go').",
+        "Overgeneralizing regular '-ed' inflections onto irregular stems (e.g., 'buyed', 'eated', 'goed')."
+      ],
+      "book_drills": [
+        "Yesterday's Diary: move the story to the past. 'I wake up late, miss the tram and run to class' -> 'I woke up late, missed the tram and ran to class'.",
+        "Detective Questions: ask about the missing detail. 'Pablo found something in the attic' -> 'What did Pablo find in the attic?'; 'They flew somewhere in May' -> 'Where did they fly in May?'."
+      ],
+      "rubric_criteria": [
+        "Accurate retrieval and pronunciation of irregular simple past verb forms.",
+        "Retention of bare infinitives following 'did' and 'didn't'."
+      ]
+    },
+    {
+      "id": "step_09_past_continuous",
+      "title": "Past Continuous Tense & Interrupted Actions",
+      "cefr_level": "A2",
+      "prerequisites": [
+        "step_04_present_continuous",
+        "step_08_past_simple_regular_irregular"
+      ],
+      "grammar_rules": [
+        "Form past continuous using subject + past auxiliary 'be' (was/were) + verb-ing.",
+        "Combine past continuous with past simple using conjunctions 'while' (continuous background) and 'when' (punctual interruption).",
+        "Negate past continuous with 'was not' (wasn't) or 'were not' (weren't) before the participle."
+      ],
+      "target_vocabulary": [
+        "combing",
+        "customer",
+        "expecting",
+        "host",
+        "ironing",
+        "pub",
+        "reservation",
+        "delay"
+      ],
+      "practice_prompts": [
+        "Describe what you and your family members were doing yesterday at 8:00 AM when the phone rang.",
+        "Give an eyewitness testimony explaining background events taking place immediately before an unexpected accident occurred."
+      ],
+      "pedagogical_theory": [
+        "The past continuous expresses aspectual durativity in the past, establishing narrative setting and background action.",
+        "Dual aspect narrative structures contrast ongoing framing actions (past continuous) with foregrounded punctiliar event triggers (past simple)."
+      ],
+      "common_pitfalls": [
+        "Using past simple in both clauses without aspectual distinction (e.g., 'I cooked dinner when the alarm rang' for an action already in progress).",
+        "Subject-auxiliary agreement errors with 'was' and 'were' (e.g., 'We was eating dinner')."
+      ],
+      "book_drills": [
+        "Power Cut: say what everyone was doing when the lights went out. 'Mum / read' -> 'Mum was reading when the lights went out'; 'the twins / build a robot' -> 'The twins were building a robot when the lights went out'.",
+        "Long and Short Actions: 'While we ___ (climb) the volcano, it ___ (start) to snow' -> 'were climbing / started'; 'Andrea ___ (drop) her phone while she ___ (cross) the bridge' -> 'dropped / was crossing'."
+      ],
+      "rubric_criteria": [
+        "Accurate inflection of 'was' versus 'were' matching grammatical persons.",
+        "Correct aspectual integration of 'while' clauses (durative) and 'when' clauses (punctual)."
+      ]
+    },
+    {
+      "id": "step_11_questions_wh_tags_indirect",
+      "title": "Wh-Questions, Tag Questions & Indirect Questions",
+      "cefr_level": "A2",
+      "prerequisites": [
+        "step_03_present_simple_imperatives",
+        "step_08_past_simple_regular_irregular"
+      ],
+      "grammar_rules": [
+        "Wh-questions follow: Wh-word + auxiliary/modal + subject + main verb (except subject questions with who/what).",
+        "Tag questions invert polarity: affirmative statement takes negative tag, negative statement takes affirmative tag (e.g., 'Your brother plays the drums, doesn't he?').",
+        "Indirect questions embed clauses into affirmative word order without auxiliary inversion (e.g., 'Can you explain how this machine works?')."
+      ],
+      "target_vocabulary": [
+        "deadline",
+        "give up",
+        "grumpy",
+        "on time",
+        "remember",
+        "shape",
+        "solution",
+        "trying"
+      ],
+      "practice_prompts": [
+        "Simulate an interview with your favorite celebrity using diverse Wh-words and tag questions to confirm information.",
+        "Politely ask a customer service representative for directions and store hours using indirect question frames."
+      ],
+      "pedagogical_theory": [
+        "Interrogative syntax develops from basic inversion to complex embedded clauses and sociopragmatic softening devices.",
+        "Question tags negotiate consensus and elicit conversational uptake in communicative exchanges."
+      ],
+      "common_pitfalls": [
+        "Inverting subject and auxiliary inside indirect questions (e.g., 'Do you know where is the lift?').",
+        "Failing to invert polarity or matching wrong auxiliaries in tag questions (e.g., 'You like coffee, isn't it?')."
+      ],
+      "book_drills": [
+        "Finish the Tag: 'You brought the charger, ___?' -> 'didn't you?'; 'The soup isn't spicy, ___?' -> 'is it?'; 'Your parents can drive, ___?' -> 'can't they?'.",
+        "Softer Questions: make it polite. 'Where is platform six?' -> 'Could you tell me where platform six is?'; 'When does the pharmacy open?' -> 'Do you know when the pharmacy opens?'."
+      ],
+      "rubric_criteria": [
+        "Correct declarative word order maintenance inside indirect embedded clauses.",
+        "Accurate auxiliary and polarity agreement in question tags."
+      ]
+    },
+    {
+      "id": "step_12_possessives_genitive_case",
+      "title": "Possessive Adjectives, Possessive Pronouns & Genitive Case",
+      "cefr_level": "A2",
+      "prerequisites": [
+        "step_01_personal_object_pronouns"
+      ],
+      "grammar_rules": [
+        "Possessive adjectives (my, your, his, her, its, our, their) must always precede a modified noun.",
+        "Possessive pronouns (mine, yours, his, hers, ours, theirs) stand alone and replace the noun phrase entirely.",
+        "Saxon genitive attaches 's to singular nouns and irregular plurals, but appends only an apostrophe (') to regular plural nouns ending in -s."
+      ],
+      "target_vocabulary": [
+        "cheerful",
+        "film",
+        "Japanese",
+        "pleased",
+        "sashimi",
+        "sci-fi",
+        "tonight",
+        "possession"
+      ],
+      "practice_prompts": [
+        "Discuss personal belongings and tech gadgets in a workplace, establishing exact ownership using pronouns and Saxon genitives.",
+        "Debate film and dining preferences with a friend, comparing your favorite genres and meals with theirs."
+      ],
+      "pedagogical_theory": [
+        "Possessive systems establish deterministic nominal ownership and discourse economy through anaphoric reference.",
+        "The Saxon genitive differentiates human/animate possession from prepositional 'of' phrases common in Romance languages."
+      ],
+      "common_pitfalls": [
+        "Placing an article before possessive adjectives (e.g., 'the my dog').",
+        "Confusing possessive adjectives with possessive pronouns (e.g., 'This is mine book' or 'That book is your')."
+      ],
+      "book_drills": [
+        "Lost Property: name the owner. 'umbrella / my neighbour' -> 'It's my neighbour's umbrella'; 'medals / the swimmers' -> 'They're the swimmers' medals'; 'drawings / the women' -> 'They're the women's drawings'.",
+        "Shorter Answers: 'Is this your scarf?' -> 'Yes, it's mine'; 'Is that Tomás's guitar?' -> 'Yes, it's his'; 'Are these our seats?' -> 'Yes, they're ours'."
+      ],
+      "rubric_criteria": [
+        "Accurate structural discrimination between pre-nominal possessive adjectives and stand-alone possessive pronouns.",
+        "Correct orthographic and spoken application of singular versus plural Saxon genitive."
+      ]
+    },
+    {
+      "id": "step_13_future_simple_will_shall",
+      "title": "Future Simple: 'Will' & 'Shall'",
+      "cefr_level": "A2",
+      "prerequisites": [
+        "step_03_present_simple_imperatives"
+      ],
+      "grammar_rules": [
+        "Use modal auxiliary 'will' + bare infinitive to express spontaneous decisions, intuitive predictions, and promises.",
+        "Form negative statements with 'will not' or contraction 'won't'.",
+        "Use 'shall' in formal styles or in first-person interrogative offers and suggestions ('Shall we go?')."
+      ],
+      "target_vocabulary": [
+        "accessories",
+        "beauty salon",
+        "dressed",
+        "hardest",
+        "outfit",
+        "sweetheart",
+        "window shopping",
+        "goosebumps"
+      ],
+      "practice_prompts": [
+        "Make spontaneous on-the-spot offers and plans during an unexpected dinner date preparation.",
+        "Make predictions about what your life will look like ten years from now regarding technology, career, and travel."
+      ],
+      "pedagogical_theory": [
+        "Future simple with 'will' functions epistemic-modally, signaling non-premeditated intent formed at utterance time, unevidenced prediction, or volitional promise.",
+        "Pragmatic differentiation between 'shall' and 'will' highlights communicative register from colloquial to high formality."
+      ],
+      "common_pitfalls": [
+        "Using 'will' for predetermined, scheduled plans made prior to speaking.",
+        "Following 'will' with a full infinitive (e.g., 'I will to go')."
+      ],
+      "book_drills": [
+        "Instant Offers: react with 'will' or 'shall'. 'These boxes are heavy' -> 'I'll carry one for you'; 'I left my wallet at home' -> 'Don't worry, I'll pay'; 'It's stuffy in here' -> 'Shall I open a window?'.",
+        "Two Futures: give one promise and one refusal. 'Learning to cook' -> 'I'll try a new recipe every week, but I won't use so much salt'."
+      ],
+      "rubric_criteria": [
+        "Appropriate spontaneous modal use of 'will' versus predetermined plan structures.",
+        "Phonetic articulation of modal contractions 'I'll', 'she'll', and 'won't'."
+      ]
+    },
+    {
+      "id": "step_14_future_plans_be_going_to",
+      "title": "Future Intentions & Predictions: 'Be Going To'",
+      "cefr_level": "A2",
+      "prerequisites": [
+        "step_04_present_continuous",
+        "step_13_future_simple_will_shall"
+      ],
+      "grammar_rules": [
+        "Form future with 'be going to' using subject + present 'be' (am/is/are) + 'going to' + base verb.",
+        "Deploy 'be going to' for intentions or plans decided prior to speaking.",
+        "Use 'be going to' for predictions supported by present observable evidence (e.g., 'The kettle is shaking; the water is going to boil over')."
+      ],
+      "target_vocabulary": [
+        "arrived",
+        "business",
+        "dream",
+        "improve",
+        "price",
+        "service",
+        "successful",
+        "technical shop"
+      ],
+      "practice_prompts": [
+        "Explain your confirmed weekend schedule and planned shopping trips step by step.",
+        "Observe immediate visual signs (e.g., dark skies, an overloaded shelf) and state impending events using 'going to'."
+      ],
+      "pedagogical_theory": [
+        "'Be going to' anchors prospective future states directly in present empirical reality (current plans, tangible evidence), contrasting sharply with deductive 'will'.",
+        "In rapid speech, phonological assimilation produces /gənə/ ('gonna'), essential for receptive listening comprehension."
+      ],
+      "common_pitfalls": [
+        "Omitting the inflected auxiliary 'be' (e.g., 'I going to repair my bike').",
+        "Confusing 'will' and 'going to' in evidentiary contexts (e.g., using 'will' when a glass is already sliding off the table)."
+      ],
+      "book_drills": [
+        "Plan or Decision: 'Why are you buying seeds? - I ___ (plant) a garden' -> 'am going to plant'; 'We've run out of bread. - OK, I ___ (get) some' -> 'will get'.",
+        "Read the Signs: predict from evidence. 'The ladder is shaking' -> 'It's going to fall'; 'The runner is ten metres ahead' -> 'She's going to win'; 'The battery shows one percent' -> 'It's going to die'."
+      ],
+      "rubric_criteria": [
+        "Clear communicative distinction between prior intention ('going to') and immediate choice ('will').",
+        "Accurate morphosyntactic control of subject + auxiliary 'be' + 'going to' + verb."
+      ]
+    },
+    {
+      "id": "step_16_prefixes_and_suffixes",
+      "title": "Morphological Derivation: Prefixes & Suffixes",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_06_articles_demonstratives",
+        "step_12_possessives_genitive_case"
+      ],
+      "grammar_rules": [
+        "Prefixes (un-, in-, im-, dis-, mis-, re-, co-) modify word semantics without altering grammatical word class.",
+        "Suffixes (-ful, -less, -able, -ment, -ist, -or, -er, -ness) transform base roots across grammatical categories (e.g., noun to adjective, verb to noun).",
+        "Assimilation rules dictate prefix variants for negation (im- before bilabials m/p, il- before l, ir- before r)."
+      ],
+      "target_vocabulary": [
+        "disapproved",
+        "dishonest",
+        "embarrassing",
+        "fearless",
+        "impatient",
+        "misinterpret",
+        "senseless",
+        "unpredictable"
+      ],
+      "practice_prompts": [
+        "Narrate a challenging escape room or problem-solving experience utilizing derived adjectives and nouns.",
+        "Describe professional qualities and negative workplace behaviors using prefixed antonyms."
+      ],
+      "pedagogical_theory": [
+        "Morphological derivation exponentially expands lexical resource by teaching bound morphemes as generative word-formation devices.",
+        "Focus on affixation enables decoding of unfamiliar academic and professional lexical items without dictionary dependency."
+      ],
+      "common_pitfalls": [
+        "Attaching the wrong negative prefix (e.g., saying 'unpatient' instead of 'impatient' or 'disresponsible' instead of 'irresponsible').",
+        "Double affixation errors or incorrect spelling adjustments when suffixing (e.g., 'beautifull' or 'senselessnessly')."
+      ],
+      "book_drills": [
+        "Opposites: add a negative prefix. 'patient' -> 'impatient'; 'legal' -> 'illegal'; 'connect' -> 'disconnect'; 'usual' -> 'unusual'; then use two of them in a sentence about travel.",
+        "Word Builder: change the word to fit. 'Be ___ (care) with that glass' -> 'careful'; 'Her ___ (kind) surprised us' -> 'kindness'; 'He works as a ___ (translate)' -> 'translator'."
+      ],
+      "rubric_criteria": [
+        "Accurate application of prefix assimilation rules based on root phonetics.",
+        "Morphosyntactic accuracy in deriving adjectives and nouns within narrative contexts."
+      ]
+    },
+    {
+      "id": "step_17_ed_ing_adjectives_gerunds_infinitives",
+      "title": "-Ed vs -Ing Adjectives & Gerunds vs Infinitives",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_04_present_continuous",
+        "step_16_prefixes_and_suffixes"
+      ],
+      "grammar_rules": [
+        "-ed adjectives describe an internal emotional state or feeling experienced by an animate referent.",
+        "-ing adjectives describe the external cause, property, or stimulus that triggers that emotional state.",
+        "Verbs of preference and catenative verbs take either gerunds (e.g., admit, avoid, enjoy, quit) or infinitives (e.g., agree, decide, hope, promise)."
+      ],
+      "target_vocabulary": [
+        "annoying",
+        "bored",
+        "boring",
+        "confusing",
+        "depressed",
+        "disappointing",
+        "frightened",
+        "inventory"
+      ],
+      "practice_prompts": [
+        "Critique a newly released movie or theater show, contrasting how you felt (-ed) with how the storyline was (-ing).",
+        "Discuss your professional hobbies and personal goals, detailing what you enjoy doing versus what you hope to achieve."
+      ],
+      "pedagogical_theory": [
+        "Participial adjectives derive from active and passive thematic roles (experiencer vs. stimulus).",
+        "Catenative verb complementation relies on cognitive semantic associations: gerunds often evoke factual/continuous realities, while infinitives project potential/future actions."
+      ],
+      "common_pitfalls": [
+        "Describing oneself with -ing adjectives (e.g., 'I am very boring in class' when meaning 'bored').",
+        "Using infinitives after prepositions or verbs that demand gerunds (e.g., 'I look forward to meet you')."
+      ],
+      "book_drills": [
+        "Cause or Feeling: 'The instructions were ___ (confuse), so everyone felt ___ (confuse)' -> 'confusing / confused'; 'I was ___ (amaze) by the ___ (amaze) view' -> 'amazed / amazing'.",
+        "Verb Partners: 'Camila avoids ___ (drive) at night' -> 'driving'; 'They promised ___ (send) photos' -> 'to send'; 'I look forward to ___ (meet) your team' -> 'meeting'."
+      ],
+      "rubric_criteria": [
+        "Accurate semantic separation between experiencer (-ed) and stimulus (-ing).",
+        "Correct catenative verb complement selection (gerund vs. full infinitive)."
+      ]
+    },
+    {
+      "id": "step_18_prepositional_verbs",
+      "title": "Prepositional Verbs & Spatial-Directional Motion",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_07_prepositions_time_place"
+      ],
+      "grammar_rules": [
+        "Prepositional verbs consist of a lexical verb plus a fixed preposition that retains its literal core meaning.",
+        "The prepositional object must follow the preposition directly and cannot be separated by an object pronoun or noun phrase.",
+        "Prepositions of movement (into, out of, towards, across, through, onto) specify trajectory relative to boundaries and dimensional spaces."
+      ],
+      "target_vocabulary": [
+        "admire",
+        "apologize for",
+        "belong to",
+        "concentrate on",
+        "depend on",
+        "graduate from",
+        "suffer from",
+        "windshield"
+      ],
+      "practice_prompts": [
+        "Describe navigating an obstacle course or a route through town, utilizing dynamic movement prepositions.",
+        "Discuss your academic trajectory and personal obligations, explaining who you depend on and what you are grateful for."
+      ],
+      "pedagogical_theory": [
+        "Prepositional verbs maintain compositional transparency compared to idiomatic phrasal verbs, yet require fixed selectional collocations.",
+        "Spatial schema semantics govern movement prepositions, tracking vector trajectory across containers and planar surfaces."
+      ],
+      "common_pitfalls": [
+        "Separating the preposition from the verb (e.g., saying 'I depend him on' instead of 'I depend on him').",
+        "Transferring native language prepositions directly (e.g., saying 'married with' instead of 'married to', or 'depend of' instead of 'depend on')."
+      ],
+      "book_drills": [
+        "Missing Partner: 'This recipe consists ___ four ingredients' -> 'of'; 'Nobody objected ___ the plan' -> 'to'; 'We are waiting ___ the results' -> 'for'; 'She insisted ___ paying' -> 'on'.",
+        "Give Directions: describe a short walk with three movement prepositions. Model: 'Walk across the square, go through the arch and head towards the lighthouse'."
+      ],
+      "rubric_criteria": [
+        "Accurate retrieval of dependent prepositions following target verbs.",
+        "Correct spatial-directional differentiation during dynamic motion descriptions."
+      ]
+    },
+    {
+      "id": "step_19_phrasal_verbs_work_travel_health",
+      "title": "Phrasal Verbs: Workplace, Travel & Health Domains",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_18_prepositional_verbs"
+      ],
+      "grammar_rules": [
+        "Separable transitive phrasal verbs allow noun objects between verb and particle, but require object pronouns between verb and particle (e.g., 'call it off').",
+        "Inseparable and intransitive phrasal verbs must maintain strict verb-particle adjacency (e.g., 'pass out', 'look after her').",
+        "Multi-word verbs must conjugate their lexical verb root while preserving particle forms across all tenses."
+      ],
+      "target_vocabulary": [
+        "burn out",
+        "call off",
+        "carry out",
+        "come down with",
+        "fill in for",
+        "pass away",
+        "see off",
+        "take off"
+      ],
+      "practice_prompts": [
+        "Roleplay calling your employer to report sickness, explaining symptoms with health phrasal verbs and requesting a colleague to fill in.",
+        "Narrate the process of seeing a family member off at an airport and returning home after their flight takes off."
+      ],
+      "pedagogical_theory": [
+        "Phrasal verbs involve non-compositional semantic shifts where particle incorporation creates distinct figurative meanings.",
+        "Syntactic transitivity and separability parameters govern object placement and structural coherence in idiomatic English."
+      ],
+      "common_pitfalls": [
+        "Placing an object pronoun after a separable particle (e.g., 'I called off it' instead of 'I called it off').",
+        "Attempting to separate intransitive phrasal verbs (e.g., 'The plane took the runway off')."
+      ],
+      "book_drills": [
+        "Say It with a Phrasal Verb: 'The concert was cancelled' -> 'The concert was called off'; 'I need to complete this form' -> 'I need to fill in this form'; 'Our flight left at noon' -> 'Our flight took off at noon'.",
+        "Move the Pronoun: 'Switch off the heater' -> 'Switch the heater off' -> 'Switch it off'; 'Put on your gloves' -> 'Put your gloves on' -> 'Put them on'."
+      ],
+      "rubric_criteria": [
+        "Correct pronoun placement within separable phrasal verb structures.",
+        "Idiomatic precision and correct contextual application within work, health, and travel domains."
+      ]
+    },
+    {
+      "id": "step_21_comparatives_and_superlatives",
+      "title": "Comparative & Superlative Adjectives",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_06_articles_demonstratives",
+        "step_16_prefixes_and_suffixes"
+      ],
+      "grammar_rules": [
+        "Single-syllable adjectives append -er/-est; adjectives of three or more syllables require periphrastic 'more'/'most'.",
+        "Two-syllable adjectives ending in -y change to -ier/-iest; other two-syllable adjectives generally use 'more'/'most'.",
+        "Irregular adjectives transform completely: good/better/best, bad/worse/worst, little/less/least, much/more/most."
+      ],
+      "target_vocabulary": [
+        "clearest",
+        "fattest",
+        "happiest",
+        "intelligent",
+        "least",
+        "powerful",
+        "ugliest",
+        "wealthy"
+      ],
+      "practice_prompts": [
+        "Compare three cities or vacation destinations you have visited, assessing accommodations, expenses, and weather.",
+        "Debate the merits of different vehicles or devices, establishing which is the most reliable, expensive, or fast."
+      ],
+      "pedagogical_theory": [
+        "Gradation morphosyntax establishes relative orderings along scalar adjective dimensions.",
+        "Comparative structures employ explicit standard markers ('than'), whereas superlatives delineate extreme points within a defined set."
+      ],
+      "common_pitfalls": [
+        "Double marking degrees of comparison (e.g., 'more better' or 'most happiest').",
+        "Omitting 'the' before superlative forms (e.g., 'This is oldest bridge in town')."
+      ],
+      "book_drills": [
+        "Three Phones: compare them aloud. Phone A costs 100, B costs 250, C costs 400. Model: 'B is more expensive than A, but C is the most expensive'. Continue with 'light', 'heavy' and 'reliable'.",
+        "Upgrade the Adjective: 'Today is ___ (cold) than yesterday' -> 'colder'; 'That was the ___ (good) mango of the season' -> 'best'; 'My new route is ___ (safe) than the old one' -> 'safer'."
+      ],
+      "rubric_criteria": [
+        "Accurate morphological synthesis of regular and irregular comparative/superlative forms.",
+        "Consistent inclusion of obligatory structural markers ('than' for comparatives, 'the' for superlatives)."
+      ]
+    },
+    {
+      "id": "step_22_reflexive_and_indefinite_pronouns",
+      "title": "Reflexive & Indefinite Pronouns",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_01_personal_object_pronouns",
+        "step_12_possessives_genitive_case"
+      ],
+      "grammar_rules": [
+        "Use reflexive pronouns (-self/-selves) when the subject and direct/indirect object of the clause are co-referential.",
+        "Use intensive pronouns immediately after noun/pronoun or at clause end to emphasize autonomous agency without semantic change.",
+        "Indefinite pronouns compound quantifiers (every-, some-, any-, no-) with nominal bases (-body, -one, -thing, -where) and govern singular verb agreement."
+      ],
+      "target_vocabulary": [
+        "anybody",
+        "assignment",
+        "by myself",
+        "do-it-yourself",
+        "everything",
+        "herself",
+        "nobody",
+        "themselves"
+      ],
+      "practice_prompts": [
+        "Describe house renovations, home repairs, or artistic tasks you completed entirely by yourself.",
+        "Discuss a party or mystery situation where someone went missing and nobody knew anything."
+      ],
+      "pedagogical_theory": [
+        "Reflexives satisfy binding principles in syntactic theory, requiring local antecedents within the governing category.",
+        "Indefinite pronouns quantify unspecified referents and require systematic negative polarity item (NPI) awareness."
+      ],
+      "common_pitfalls": [
+        "Using reflexive pronouns where standard personal pronouns are required (e.g., 'He gave it to Mary and myself').",
+        "Creating double negatives with negative indefinites (e.g., 'I didn't see nobody' instead of 'I didn't see anybody')."
+      ],
+      "book_drills": [
+        "Nobody Helped: finish the sentence. 'I fixed the tap ___' -> 'myself'; 'Valeria taught ___ to juggle' -> 'herself'; 'You two should be proud of ___' -> 'yourselves'.",
+        "Mystery House: 'There is ___ in the basement. I can hear footsteps' -> 'somebody'; 'I looked in every drawer but found ___' -> 'nothing'; 'Has ___ seen my glasses?' -> 'anybody'."
+      ],
+      "rubric_criteria": [
+        "Accurate co-referential alignment between subject antecedents and reflexive pronouns.",
+        "Correct grammatical polarity selection between 'any-', 'some-', and 'no-' compound indefinites."
+      ]
+    },
+    {
+      "id": "step_23_modals_probability_ability_permission",
+      "title": "Modals of Ability, Permission & Probability",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_03_present_simple_imperatives",
+        "step_13_future_simple_will_shall"
+      ],
+      "grammar_rules": [
+        "Modal auxiliaries (can, could, may, might, must) precede the bare infinitive of lexical verbs without adding '-s' or 'to'.",
+        "Degrees of epistemic probability scale from logical certainty ('must', negative 'can't') down to uncertainty ('may', 'might', 'could').",
+        "Permission requests observe register gradients: 'May' and 'Could' mark high politeness/formality; 'Can' marks informal interaction."
+      ],
+      "target_vocabulary": [
+        "ability",
+        "certainty",
+        "clue",
+        "evidence",
+        "investigate",
+        "permission",
+        "probability",
+        "uncertain"
+      ],
+      "practice_prompts": [
+        "Inspect a staged crime scene or mysterious picture, making speculative deductions about what must, might, or cannot have occurred.",
+        "Roleplay an office scenario where an intern politely asks a supervisor for permission to use equipment and leave early."
+      ],
+      "pedagogical_theory": [
+        "Modality bifurcates into epistemic judgments (degrees of propositional truth/likelihood) and deontic/dynamic acts (permission and physical capacity).",
+        "Pragmatic competence involves calibrating modal strength to avoid bluntness or unwarranted epistemic commitment."
+      ],
+      "common_pitfalls": [
+        "Using 'must not' to express logical impossibility instead of prohibition (failing to use 'can't', e.g., saying 'That mustn't be the right address' instead of 'That can't be the right address').",
+        "Inserting 'to' after modal verbs (e.g., 'I can to swim')."
+      ],
+      "book_drills": [
+        "How Sure Are You: respond to the clue. 'Her coat and bag are gone' -> 'She must have left'; 'He just ate three plates' -> 'He can't be hungry'; 'The parcel is unlabelled' -> 'It might be for us'.",
+        "Ask Permission Twice: once to a friend, once to a manager. 'use the projector' -> 'Can I use the projector?' / 'Could I possibly use the projector, please?'."
+      ],
+      "rubric_criteria": [
+        "Accurate semantic calibration of certainty levels using 'must', 'might', and 'can't'.",
+        "Syntactic avoidance of 'to' after modal auxiliaries in spontaneous spoken production."
+      ]
+    },
+    {
+      "id": "step_24_modals_advice_and_obligation",
+      "title": "Modals of Advice & Obligation",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_23_modals_probability_ability_permission"
+      ],
+      "grammar_rules": [
+        "Use 'must' for strong, speaker-internal subjective obligation; use 'have to' for institutional, rule-based external necessity.",
+        "'Must not' (mustn't) expresses strict prohibition, whereas 'don't have to' signifies an absence of obligation/necessity.",
+        "Use 'should' and 'shouldn't' to deliver recommendations, mild moral obligations, or prudent advice."
+      ],
+      "target_vocabulary": [
+        "admire",
+        "advice",
+        "delay",
+        "icebreaker",
+        "necessity",
+        "obligation",
+        "prohibition",
+        "stingy"
+      ],
+      "practice_prompts": [
+        "Provide health, academic, and safety advice to a stressed college student preparing for final examinations.",
+        "Explain workplace rules, distinguishing strictly forbidden actions from optional tasks."
+      ],
+      "pedagogical_theory": [
+        "Deontic modality regulates interpersonal behavior across gradients of social power, institutional authority, and peer solidarity.",
+        "Distinguishing non-necessity ('don't have to') from prohibition ('mustn't') constitutes a vital communicative threshold for accurate functional compliance."
+      ],
+      "common_pitfalls": [
+        "Using 'mustn't' when something is simply optional/unnecessary (e.g., saying 'It's a casual dinner, you mustn't wear a tie' instead of 'you don't have to wear a tie').",
+        "Forgetting third-person inflection on 'has to' (e.g., 'He have to work')."
+      ],
+      "book_drills": [
+        "Airport Rules: 'You ___ show your passport' -> 'have to'; 'You ___ carry fireworks' -> 'mustn't'; 'You ___ print the ticket because the app is enough' -> 'don't have to'.",
+        "Friendly Advice: give one 'should' and one 'shouldn't'. 'I can't sleep before exams' -> 'You should go for a short walk. You shouldn't look at your phone in bed'."
+      ],
+      "rubric_criteria": [
+        "Clear communicative distinction between prohibition ('mustn't') and lack of obligation ('don't have to').",
+        "Natural prosodic intonation when offering recommendations with 'should'."
+      ]
+    },
+    {
+      "id": "step_26_conjunctions_coordinating_subordinating_correlative",
+      "title": "Conjunctions: Coordinating, Subordinating & Correlative",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_08_past_simple_regular_irregular",
+        "step_18_prepositional_verbs"
+      ],
+      "grammar_rules": [
+        "Coordinating conjunctions (FANBOYS: for, and, nor, but, or, yet, so) connect grammatically equal words, phrases, or independent clauses.",
+        "Subordinating conjunctions (although, since, while, unless, because) introduce dependent clauses, requiring a comma when fronted.",
+        "Correlative conjunctions work in fixed pairs (either...or, neither...nor, both...and, not only...but also) and require parallel syntactic balance."
+      ],
+      "target_vocabulary": [
+        "although",
+        "attempt",
+        "cotton candy",
+        "correlative",
+        "either...or",
+        "neither...nor",
+        "not only...but also",
+        "subordinate"
+      ],
+      "practice_prompts": [
+        "Narrate a multi-stage story based on comic strip panels, connecting causal, contrastive, and temporal sequences with diverse conjunctions.",
+        "Present an argument comparing living in small apartments versus large rural houses using correlative structures."
+      ],
+      "pedagogical_theory": [
+        "Clause combining moves learners from paratactic coordination to hypotactic subordination, a hallmark of intermediate syntactic maturity.",
+        "Parallelism constraints in correlative constructions enforce cognitive discipline over coordinated constituent structures."
+      ],
+      "common_pitfalls": [
+        "Double-marking concession and contrast in a single sentence (e.g., 'Although it was raining, but we went out').",
+        "Mispairing correlative conjunctions (e.g., 'neither...or' instead of 'neither...nor')."
+      ],
+      "book_drills": [
+        "Join the Ideas: 'The trail was steep. We reached the top.' (although) -> 'Although the trail was steep, we reached the top'; 'Bring a torch. It gets dark early.' (because) -> 'Bring a torch because it gets dark early'.",
+        "Pairs: '___ the bakery ___ the café opens before seven' (not one, not the other) -> 'Neither / nor'; 'You can pay ___ by card ___ in cash' (one of two) -> 'either / or'."
+      ],
+      "rubric_criteria": [
+        "Accurate clause punctuation and prosody when fronting subordinate clauses.",
+        "Correct pairing and parallel syntactic structure in correlative expressions."
+      ]
+    },
+    {
+      "id": "step_27_confusing_verbs_do_make_see_look_watch",
+      "title": "Lexical Discrimination: Do/Make, See/Look/Watch & Remember/Remind",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_03_present_simple_imperatives",
+        "step_17_ed_ing_adjectives_gerunds_infinitives"
+      ],
+      "grammar_rules": [
+        "Use 'do' for tasks, jobs, chores, and non-specific actions; use 'make' for creating, constructing, producing results, and speech acts.",
+        "'See' is passive visual reception; 'look (at)' is intentional directional gaze; 'watch' is active sustained observation over time.",
+        "'Remember' is internal memory retrieval; 'remind' is an external transitive prompt that requires an explicit human object (remind someone)."
+      ],
+      "target_vocabulary": [
+        "best man",
+        "bouquet",
+        "do business",
+        "elopement",
+        "make a difference",
+        "make friends",
+        "wedding vows",
+        "toast"
+      ],
+      "practice_prompts": [
+        "Discuss wedding plans and household responsibilities, properly distinguishing chores you 'do' from arrangements you 'make'.",
+        "Roleplay helping a forgetful friend prepare for an interview, reminding them of tasks while asking what they remember."
+      ],
+      "pedagogical_theory": [
+        "Semantic feature analysis disentangles high-frequency lexical twins characterized by subtle aspectual, visual, and transitivity differences.",
+        "Collocational competence with delexicalized verbs ('do' vs 'make') prevents fossilized lexical transfer from native language substrates."
+      ],
+      "common_pitfalls": [
+        "Saying 'make homework' instead of 'do homework' or 'do a mistake' instead of 'make a mistake'.",
+        "Using 'remind' without an object pronoun (e.g., 'Remind to lock the gate' instead of 'Remind me to lock the gate')."
+      ],
+      "book_drills": [
+        "Do or Make: '___ a decision' -> 'make'; '___ the laundry' -> 'do'; '___ progress' -> 'make'; '___ your best' -> 'do'; then tell a short story using two of them.",
+        "Eyes and Memory: 'We ___ the turtles for an hour' -> 'watched'; '___ at this map!' -> 'Look'; 'Please ___ me to water the plants' -> 'remind'; 'I don't ___ her surname' -> 'remember'."
+      ],
+      "rubric_criteria": [
+        "Correct collocational choice between 'do' and 'make' in varied situational contexts.",
+        "Accurate syntactic frame construction with 'remind' (requiring direct personal object)."
+      ]
+    },
+    {
+      "id": "step_28_the_verb_get_and_collocations",
+      "title": "Polysemy of 'Get' & Phrasal Collocations",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_18_prepositional_verbs",
+        "step_27_confusing_verbs_do_make_see_look_watch"
+      ],
+      "grammar_rules": [
+        "'Get' conveys five primary core meanings: obtain/buy, receive, arrive at a destination, become (state change), or take transportation.",
+        "'Get + infinitive' signifies managing or having the opportunity to perform an action (e.g., 'I got to visit Paris').",
+        "'Get + object + infinitive' functions as a causative construction denoting persuading or causing someone to act (e.g., 'I got him to sign')."
+      ],
+      "target_vocabulary": [
+        "deceitful",
+        "equation",
+        "get along",
+        "get away with",
+        "get by",
+        "get divorced",
+        "get over",
+        "inheritance"
+      ],
+      "practice_prompts": [
+        "Narrate the life journey of an immigrant adapting to a new country, describing getting a car, getting used to the culture, and getting by.",
+        "Negotiate a group project, explaining how you got team members to collaborate and overcome operational hurdles."
+      ],
+      "pedagogical_theory": [
+        "Prototypical polysemous verbs require radial category mapping from physical motion/acquisition into abstract state transitions.",
+        "Causative and permissive constructions with 'get' structure intermediate-level voice and agency manipulation."
+      ],
+      "common_pitfalls": [
+        "Omitting 'to' in causative structures with 'get' (e.g., saying 'I got him sign' instead of 'I got him to sign').",
+        "Overusing formal Latinate verbs ('arrive', 'become', 'purchase') in casual spoken contexts where native English requires 'get'."
+      ],
+      "book_drills": [
+        "Which 'Get': explain the meaning. 'It gets dark at six' -> becomes; 'I got your message' -> received; 'We got home before the storm' -> arrived; 'She got new boots' -> bought.",
+        "Get Things Moving: say who was persuaded. 'My sister agreed to join the choir because I asked her' -> 'I got my sister to join the choir'; 'The coach convinced us to stretch' -> 'The coach got us to stretch'."
+      ],
+      "rubric_criteria": [
+        "Context-appropriate deployment of 'get' across state-change, motion, and causative frames.",
+        "Accurate control of causative infinitive syntax (get + noun phrase + to-infinitive)."
+      ]
+    },
+    {
+      "id": "step_29_used_to_be_used_to_get_used_to",
+      "title": "Habitual & Accustomed States: 'Used to', 'Be used to' & 'Get used to'",
+      "cefr_level": "B1",
+      "prerequisites": [
+        "step_08_past_simple_regular_irregular",
+        "step_17_ed_ing_adjectives_gerunds_infinitives",
+        "step_28_the_verb_get_and_collocations"
+      ],
+      "grammar_rules": [
+        "'Used to + base verb' describes discontinued past habits, repeated actions, or states that are no longer true.",
+        "'Be used to + noun/gerund (-ing)' denotes an established state of familiarity, comfort, or acclimation.",
+        "'Get used to + noun/gerund (-ing)' expresses the dynamic ongoing process of becoming accustomed to an unfamiliar stimulus."
+      ],
+      "target_vocabulary": [
+        "accustomed",
+        "as well",
+        "babe",
+        "delighted",
+        "hurry",
+        "night shifts",
+        "right away",
+        "wonder"
+      ],
+      "practice_prompts": [
+        "Contrast your childhood habits and past lifestyle with your current everyday routines.",
+        "Discuss adapting to living in a foreign country, explaining what was shocking, what you got used to, and what you are still not used to."
+      ],
+      "pedagogical_theory": [
+        "Aspectual distinctions between terminal past habituality and progressive habituation require strict syntactico-semantic differentiation.",
+        "Distinguishing the prepositional 'to' in 'be/get used to' (followed by noun/gerund) from the infinitive particle 'to' in 'used to' represents a crucial developmental milestone."
+      ],
+      "common_pitfalls": [
+        "Using a base verb instead of a gerund after 'be used to' or 'get used to' (e.g., 'I am used to wake up early').",
+        "Using 'used to' to describe current habitual actions in the present (e.g., 'I use to go to gym now' instead of 'I usually go')."
+      ],
+      "book_drills": [
+        "Then and Now: 'In the past Iván had long hair. Now it is short' -> 'Iván used to have long hair'; 'As a child I was afraid of thunder. Now I like it' -> 'I used to be afraid of thunder'.",
+        "New in Town: 'The altitude in Quito was hard at first, but I ___ it now' -> 'am used to'; 'It took me weeks to ___ driving on the left' -> 'get used to'; 'We ___ take the ferry before the bridge opened' -> 'used to'."
+      ],
+      "rubric_criteria": [
+        "Strict morphological adherence to base infinitive after 'used to' vs. gerund after 'be/get used to'.",
+        "Accurate conceptual expression of past habits versus current acclimation processes."
+      ]
+    },
+    {
+      "id": "step_41_third_and_mixed_conditionals",
+      "title": "Past Hypotheticals: Third & Mixed Conditionals",
+      "cefr_level": "B2",
+      "prerequisites": [
+        "step_08_past_simple_regular_irregular",
+        "step_24_modals_advice_and_obligation",
+        "step_26_conjunctions_coordinating_subordinating_correlative"
+      ],
+      "grammar_rules": [
+        "Third Conditional structure: If + past perfect (had + past participle), modal perfect in main clause (would/could/might have + past participle).",
+        "Mixed Conditional (Past Condition -> Present Result): If + past perfect, present modal conditional (would + base verb) in main clause.",
+        "In negative conditions, contractions attach to auxiliaries ('hadn't done', 'wouldn't have felt')."
+      ],
+      "target_vocabulary": [
+        "backless",
+        "bustling",
+        "curated",
+        "grueling",
+        "master of ceremonies",
+        "relentless scrutiny",
+        "veil",
+        "wield"
+      ],
+      "practice_prompts": [
+        "Discuss wedding preparations or event planning crises, reflecting on what would have happened if earlier precautions had been taken.",
+        "Reflect on major personal or historical turning points, explaining how the present world would be different if past events had changed."
+      ],
+      "pedagogical_theory": [
+        "Counterfactual reasoning requires mental space blending across unfulfilled past conditions and unreal past or present outcomes.",
+        "Mixed conditionals break rigid pedagogical categorization by expressing cross-temporal causality between past decisions and current realities."
+      ],
+      "common_pitfalls": [
+        "Placing 'would have' inside the 'if' condition clause (e.g., 'If we would have left earlier...').",
+        "Failing to shift time references when constructing mixed conditionals (e.g., saying 'If I had slept well, I wouldn't have been tired now' instead of 'I wouldn't be tired now')."
+      ],
+      "book_drills": [
+        "Rewrite the Past: 'We didn't check the forecast, so we got soaked' -> 'If we had checked the forecast, we wouldn't have got soaked'; 'He lost the ticket, so he missed the final' -> 'If he hadn't lost the ticket, he wouldn't have missed the final'.",
+        "Past Cause, Present Result: 'I didn't study music, so I can't read a score' -> 'If I had studied music, I could read a score'; 'She accepted the job, so she lives in Cuenca' -> 'If she hadn't accepted the job, she wouldn't live in Cuenca'."
+      ],
+      "rubric_criteria": [
+        "Accurate verb morphology across if-clauses (had + V3) and result clauses (would + base / would have + V3).",
+        "Coherent spontaneous articulation of counterfactual regret and present hypothetical consequences."
+      ]
+    },
+    {
+      "id": "step_42_narrative_discourse_and_historical_contributions",
+      "title": "Advanced Narrative Discourse & Historical Evaluation",
+      "cefr_level": "B2",
+      "prerequisites": [
+        "step_09_past_continuous",
+        "step_41_third_and_mixed_conditionals"
+      ],
+      "grammar_rules": [
+        "Use free indirect discourse to blend third-person omniscient narration with internal character consciousness.",
+        "Deploy complex participle clauses and fronted adverbials to condense sequential historical events.",
+        "Integrate past counterfactual evaluations (e.g., 'If this contribution had never occurred, society would...') to analyze historical impact."
+      ],
+      "target_vocabulary": [
+        "acclaim",
+        "constraints",
+        "distinguished",
+        "enduring",
+        "free indirect discourse",
+        "keen",
+        "nuanced",
+        "pioneers"
+      ],
+      "practice_prompts": [
+        "Evaluate the legacy of a scientific pioneer (such as Marie Curie, Nikola Tesla, or Isaac Newton) and analyze how their work transformed modern life.",
+        "Discuss the historic constraints imposed on female figures and how literature challenged the social expectations of their era."
+      ],
+      "pedagogical_theory": [
+        "Upper-intermediate narrative competence demands moving beyond simple linear past structures into stylistic techniques like free indirect discourse and evaluative commentary.",
+        "Rhetorical justification of historical significance cultivates academic argumentation and formal register control."
+      ],
+      "common_pitfalls": [
+        "Over-relying on basic coordinate clauses ('and then... and then') rather than subordinated or participial historical structures.",
+        "Confusing biographical past facts with hypothetical evaluations of legacy."
+      ],
+      "book_drills": [
+        "Condense the Story: join the events with a participle clause. 'She finished the prototype. She invited the press' -> 'Having finished the prototype, she invited the press'; 'He was exhausted by the voyage. He slept for two days' -> 'Exhausted by the voyage, he slept for two days'.",
+        "Without That Invention: choose an everyday invention and explain its impact in three sentences. Model: 'If refrigeration had never been developed, cities would depend on food grown nearby'."
+      ],
+      "rubric_criteria": [
+        "Sophisticated syntactic subordination and discourse linking in biographical narration.",
+        "Precision in employing advanced academic vocabulary to assess socio-historical contributions."
+      ]
+    },
+    {
+      "id": "step_43_discourse_on_future_global_challenges",
+      "title": "Discourse on Global Challenges & Environmental Policy",
+      "cefr_level": "B2",
+      "prerequisites": [
+        "step_14_future_plans_be_going_to",
+        "step_26_conjunctions_coordinating_subordinating_correlative"
+      ],
+      "grammar_rules": [
+        "Formulate tentative and speculative future projections using complex modal chains ('could lead to', 'may increase', 'will likely result in').",
+        "Use cohesive discourse markers of concession, cause, and purpose (so that, in order that, provided that, whereas) in academic expositions.",
+        "Employ passive voice structures to maintain objective, impersonal register when describing environmental and socio-economic phenomena."
+      ],
+      "target_vocabulary": [
+        "acid rain",
+        "biodiversity",
+        "carbon footprint",
+        "depletion",
+        "ecosystem",
+        "greenhouse gasses",
+        "resource scarcity",
+        "sustainability"
+      ],
+      "practice_prompts": [
+        "Deliver a mini-presentation on the global consequences of resource scarcity and proposed technological or policy solutions.",
+        "Engage in an analytical debate ranking the top future threats to humanity: climate change, pandemics, AI disruptions, or resource scarcity."
+      ],
+      "pedagogical_theory": [
+        "Content-based instruction (CBI) at the B2 level develops cognitive academic language proficiency (CALP) within socio-scientific themes.",
+        "Discourse framing for global issues emphasizes cause-consequence relationships, risk probabilities, and impersonal argumentative stances."
+      ],
+      "common_pitfalls": [
+        "Making sweeping absolute assertions ('will destroy') rather than calibrated academic hedges ('could pose severe risks').",
+        "Confusing scientific nominal collocations (e.g., saying 'gas emissions of greenhouse' instead of 'greenhouse gas emissions')."
+      ],
+      "book_drills": [
+        "Careful Predictions: soften the claim. 'Droughts will ruin every farm' -> 'Droughts could threaten many farms'; 'Electric buses will end pollution' -> 'Electric buses are likely to reduce pollution in city centres'.",
+        "Cause, Contrast, Condition: give your view on saving water using 'so that', 'whereas' and 'provided that'. Model: 'Leaks should be repaired quickly so that less water is wasted'."
+      ],
+      "rubric_criteria": [
+        "Accurate control of speculative modal verb phrases and epistemic hedging.",
+        "Lexical precision in the use of specialized environmental and socio-economic terminology."
+      ]
+    },
+    {
+      "id": "step_44_cultural_awareness_idioms_slang_dialects",
+      "title": "Cultural Awareness: Idioms, Slang & Dialectal Variations",
+      "cefr_level": "B2",
+      "prerequisites": [
+        "step_19_phrasal_verbs_work_travel_health",
+        "step_27_confusing_verbs_do_make_see_look_watch"
+      ],
+      "grammar_rules": [
+        "Idiomatic expressions possess fixed syntactic structure and non-literal, culturally conventionalized figurative meaning.",
+        "Slang markers function within informal conversational registers and are prohibited in formal written discourse.",
+        "Systematic orthographic and lexical alternations govern American English (AmE) versus British English (BrE) conventions."
+      ],
+      "target_vocabulary": [
+        "bite the bullet",
+        "break the ice",
+        "buzzkill",
+        "catch up",
+        "cost an arm and a leg",
+        "hit the sack",
+        "lowkey",
+        "under the weather"
+      ],
+      "practice_prompts": [
+        "Engage in an informal chat with a friend using current colloquial idioms and slang to recount a humorous social gathering.",
+        "Analyze dialectal and spelling divergence between American and British English in a business communication setting."
+      ],
+      "pedagogical_theory": [
+        "Pragmatic and sociolinguistic competence requires discerning social register, regional variety, and figurative versus literal semantic dimensions.",
+        "Lexical chunks and fixed idioms enhance processing fluency and idiomatic authenticity in informal oral interaction."
+      ],
+      "common_pitfalls": [
+        "Altering fixed lexical constituents within idioms (e.g., saying 'break the snow' instead of 'break the ice').",
+        "Mixing informal slang into academic or formal professional writing."
+      ],
+      "book_drills": [
+        "Two Sides of the Atlantic: give the other word. 'elevator' -> 'lift'; 'vacation' -> 'holiday'; 'trash can' -> 'bin'; 'sidewalk' -> 'pavement'; then say which variety you hear more often.",
+        "Idiom in Context: choose the idiom. 'The test was very easy' -> 'It was a piece of cake'; 'We rarely see each other' -> 'We see each other once in a blue moon'; 'Stop avoiding the subject' -> 'Stop beating around the bush'."
+      ],
+      "rubric_criteria": [
+        "Appropriate register alignment (avoiding slang in formal tasks, using natural idioms in casual chats).",
+        "Accurate idiomatic semantic interpretation and syntactic reproduction without constituent distortion."
+      ]
+    },
+    {
+      "id": "step_45_advanced_academic_presentation_and_rhetoric",
+      "title": "Academic Presentation & Rhetorical Organization",
+      "cefr_level": "C1",
+      "prerequisites": [
+        "step_26_conjunctions_coordinating_subordinating_correlative",
+        "step_42_narrative_discourse_and_historical_contributions",
+        "step_43_discourse_on_future_global_challenges",
+        "step_44_cultural_awareness_idioms_slang_dialects"
+      ],
+      "grammar_rules": [
+        "Rhetorical presentation staging requires standardized transitional formulae for outlining, topic shift, signaling, and summarization.",
+        "Professional discourse requires formal epistemic framing for handling questions, objections, and hedging assertions.",
+        "Syntactic compression via nominalization, cleft sentences, and complex participial clauses is expected for high academic registers."
+      ],
+      "target_vocabulary": [
+        "background information",
+        "breakdown",
+        "delighted to be here",
+        "focus on",
+        "hesitate to ask",
+        "recap the main points",
+        "structured as follows",
+        "summarize briefly"
+      ],
+      "practice_prompts": [
+        "Deliver a formal 5-minute academic presentation on a chosen global or historical topic, demonstrating an introduction, structured body, and synthetic conclusion.",
+        "Conduct a live Q&A defense session, professionally field audience inquiries, handle unexpected objections, and clarify points using polite indirect formulations."
+      ],
+      "pedagogical_theory": [
+        "Rhetorical genre competence equips advanced speakers to guide listeners through complex informational landscapes via explicit metadiscourse.",
+        "Evaluation criteria adhere to CEFR C1 oral production benchmarks: fluency, prosodic modulation, grammatical flexibility, and audience engagement."
+      ],
+      "common_pitfalls": [
+        "Abruptly shifting topics without structural discourse signposts (e.g., 'Now talk about...').",
+        "Losing control of pacing, vocal modulation, or register consistency during unscripted audience question management."
+      ],
+      "book_drills": [
+        "Signposting: open, change topic and close a one-minute talk on a subject you know well. Model: 'My talk has two parts. First, ... That brings me to the second part ... The main point to remember is ...'.",
+        "Difficult Questions: answer politely without losing control. 'Your sample is too small' -> 'That's a fair point. A larger study would strengthen the result, although the pattern was consistent'; 'What will it cost?' -> 'I don't have a reliable figure yet, but I can send you one this week'."
+      ],
+      "rubric_criteria": [
+        "Content & Organization: Logical macrostructure (clear introduction, cohesive body, concise synthesis/conclusion) supported by evidence.",
+        "Clarity, Delivery & Range: Confident delivery, natural intonation, avoidance of jargon, and grammatical mastery under unscripted conversational pressure."
+      ]
+    }
+  ],
+  "last_generated": "2026-12-26T00:00:00.000Z",
+  "generator": "Gemini draft, with exercises and examples rewritten for this project"
+}

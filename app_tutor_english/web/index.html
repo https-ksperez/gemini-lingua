@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Gemini Lingua">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Gemini Lingua">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>Gemini Lingua</title>
+  <link rel="manifest" href="manifest.json">
+
+  <script>
+    // ======================================================================
+    // GDG English Voice Tutor — Gemini Live API Audio Engine
+    // Handles: Mic PCM capture (16kHz) → Dart, and PCM playback (24kHz) ← Dart
+    // ======================================================================
+
+    let micGeneration = 0;
+    let micStream = null;
+    let micAudioContext = null;
+    let micWorkletNode = null;
+    let playbackContext = null;
+    let nextPlaybackTime = 0;
+    let isPlaying = false;
+    let activeSourceNodes = [];
+
+    // ---- Microphone Capture (PCM 16kHz Int16) ----
+
+    window.startMicCapture = async function() {
+      const generation = ++micGeneration;
+      try {
+        // Request mic access
+        const stream = await navigator.mediaDevices.getUserMedia({
+          audio: {
+            channelCount: 1,
+            sampleRate: { ideal: 16000 },
+            echoCancellation: true,
+            noiseSuppression: true,
+            autoGainControl: true,
+          }
+        });
+
+        if (generation !== micGeneration) { stream.getTracks().forEach(t => t.stop()); return; }
+        micStream = stream;
+        const context = new AudioContext({ sampleRate: 48000, latencyHint: 'interactive' });
+        micAudioContext = context;
+        await context.resume();
+        await context.audioWorklet.addModule('pcm_audio_worklet.js');
+        if (generation !== micGeneration) return;
+
+        const source = micAudioContext.createMediaStreamSource(micStream);
+        micWorkletNode = new AudioWorkletNode(micAudioContext, 'pcm-capture-processor');
+
+        micWorkletNode.port.onmessage = function(e) {
+          if (e.data && e.data.pcmChunk) {
+            // Convert ArrayBuffer to base64
+            const bytes = new Uint8Array(e.data.pcmChunk);
+            let binary = '';
+            for (let i = 0; i < bytes.length; i++) {
+              binary += String.fromCharCode(bytes[i]);
+            }
+            const base64 = btoa(binary);
+
+            // Send to Dart
+            if (window.onMicPcmChunk) {
+              window.onMicPcmChunk(base64);
+            }
+          }
+        };
+
+        source.connect(micWorkletNode);
+        const muteGain = micAudioContext.createGain();
+        muteGain.gain.value = 0;
+        micWorkletNode.connect(muteGain);
+        muteGain.connect(micAudioContext.destination);
+
+        console.log("[GDG Audio] Mic capture started (16kHz PCM)");
+      } catch (err) {
+        if (generation !== micGeneration) return;
+        window.stopMicCapture();
+        console.error("[GDG Audio] Mic error:", err);
+        if (window.onMicError) {
+          window.onMicError(err.message || 'Microphone access denied');
+        }
+      }
+    };
+
+    window.stopMicCapture = function() {
+      micGeneration++;
+      try {
+        if (micWorkletNode) {
+          micWorkletNode.disconnect();
+          micWorkletNode = null;
+        }
+        if (micStream) {
+          micStream.getTracks().forEach(t => t.stop());
+          micStream = null;
+        }
+        if (micAudioContext && micAudioContext.state !== 'closed') {
+          micAudioContext.close();
+          micAudioContext = null;
+        }
+        console.log("[GDG Audio] Mic capture stopped");
+      } catch (err) {
+        console.warn("[GDG Audio] Stop mic error:", err);
+      }
+    };
+
+    // ---- PCM Playback (24kHz Int16 from Gemini) ----
+
+    function ensurePlaybackContext() {
+      if (!playbackContext || playbackContext.state === 'closed') {
+        playbackContext = new AudioContext({ sampleRate: 24000, latencyHint: 'interactive' });
+        nextPlaybackTime = 0;
+        console.log("[GDG Audio] Playback context created (24kHz)");
+      }
+      if (playbackContext.state === 'suspended') {
+        playbackContext.resume();
+      }
+    }
+
+    window.playPcmChunk = function(base64Data) {
+      try {
+        ensurePlaybackContext();
+
+        // Decode base64 to ArrayBuffer
+        const binary = atob(base64Data);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) {
+          bytes[i] = binary.charCodeAt(i);
+        }
+
+        // Convert Int16 PCM to Float32
+        const int16 = new Int16Array(bytes.buffer);
+        const float32 = new Float32Array(int16.length);
+        for (let i = 0; i < int16.length; i++) {
+          float32[i] = int16[i] / 32768.0;
+        }
+
+        // Create AudioBuffer
+        const audioBuffer = playbackContext.createBuffer(1, float32.length, 24000);
+        audioBuffer.copyToChannel(float32, 0);
+
+        // Schedule for gapless playback
+        const source = playbackContext.createBufferSource();
+        source.buffer = audioBuffer;
+        source.connect(playbackContext.destination);
+
+        const now = playbackContext.currentTime;
+        const startTime = Math.max(now, nextPlaybackTime);
+        source.start(startTime);
+
+        nextPlaybackTime = startTime + audioBuffer.duration;
+        isPlaying = true;
+
+        activeSourceNodes.push(source);
+        source.onended = function() {
+          const idx = activeSourceNodes.indexOf(source);
+          if (idx > -1) activeSourceNodes.splice(idx, 1);
+
+          // If no more sources are queued, playback is done
+          if (activeSourceNodes.length === 0) {
+            isPlaying = false;
+            if (window.onPlaybackComplete) {
+              window.onPlaybackComplete();
+            }
+          }
+        };
+      } catch (err) {
+        console.error("[GDG Audio] Playback error:", err);
+      }
+    };
+
+    window.clearAudioPlayback = function() {
+      try {
+        activeSourceNodes.forEach(s => {
+          s.onended = null;
+          try { s.stop(); s.disconnect(); } catch (_) {}
+        });
+        activeSourceNodes = [];
+        nextPlaybackTime = 0;
+        isPlaying = false;
+        console.log("[GDG Audio] Audio playback cleared (interruption)");
+      } catch (err) {
+        console.warn("[GDG Audio] Clear playback error:", err);
+      }
+    };
+
+    window.isAudioPlaying = function() {
+      return isPlaying;
+    };
+
+    // ---- Legacy SpeechSynthesis for Spanish instructions (fallback) ----
+
+    let previewSpeed = 0.85;
+    window.setPreviewSpeed = speed => { previewSpeed = Math.min(1.15, Math.max(0.75, speed)); };
+    window.stopPreview = () => { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); };
+    window.speakTutorText = function(text, voiceChoice) {
+      if (!text || text.trim() === '') {
+        if (window.onTutorFinishedSpeaking) window.onTutorFinishedSpeaking();
+        return;
+      }
+      if (!('speechSynthesis' in window)) {
+        if (window.onTutorFinishedSpeaking) window.onTutorFinishedSpeaking();
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      const utt = new SpeechSynthesisUtterance(text);
+      utt.lang = 'en-US';
+      utt.rate = previewSpeed;
+      utt.onend = function() {
+        if (window.onTutorFinishedSpeaking) window.onTutorFinishedSpeaking();
+      };
+      utt.onerror = function() {
+        if (window.onTutorFinishedSpeaking) window.onTutorFinishedSpeaking();
+      };
+      window.speechSynthesis.speak(utt);
+    };
+
+    // Audio unlock on user gesture
+    window.addEventListener('click', function() {
+      ensurePlaybackContext();
+      if ('speechSynthesis' in window) window.speechSynthesis.resume();
+    }, { once: true });
+  </script>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
